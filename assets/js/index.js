@@ -61,5 +61,5 @@ let second = minutes * 60;
 alert(minutes + "хвилин = " + second + " секунд ");
 
 let greeting = "Hello, ";
-let useerName = prompt("Ввежіть своє ім'я: ");
+let userName = prompt("Ввежіть своє ім'я: ");
 alert(greeting + userName + "!");

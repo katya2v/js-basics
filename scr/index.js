@@ -47,8 +47,8 @@ num--;
 console.log("Результат: ", num);
 
 // Завдання на введення/виведння
-let num3 = prompt("Введіть число: ");
-let square = num3 + num3;
+let num3 = Number(prompt("Введіть число: "));
+let square = num3 * num3;
 alert("Квадрат числа: " + square);
 
 let c = prompt("Введіть перше число: ");
